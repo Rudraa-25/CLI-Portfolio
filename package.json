@@ -1,0 +1,26 @@
+{
+  "name": "rudraa-cli",
+  "version": "1.0.1",
+  "description": "CLI Portfolio - Meet Rudraa through your terminal!",
+  "main": "src/index.js",
+  "bin": {
+    "rudraa": "bin/portfolio.js"
+  },
+  "scripts": {
+    "start": "node bin/portfolio.js",
+    "test": "echo \"No tests yet\""
+  },
+  "keywords": [
+    "cli",
+    "portfolio",
+    "terminal",
+    "ascii"
+  ],
+  "author": "Rudraa",
+  "license": "MIT",
+  "dependencies": {
+    "clipboardy": "^5.3.1",
+    "open": "^11.0.0",
+    "picocolors": "^1.1.1"
+  }
+}
