@@ -5,7 +5,7 @@ const pc = require('picocolors');
 // Attempt to load profile from assets
 let portrait = [];
 try {
-  const profilePath = path.join(__dirname, '..', 'assets', 'profile.txt');
+  const profilePath = path.join(__dirname, '..', 'assets', 'panther.txt');
   if (fs.existsSync(profilePath)) {
     portrait = fs.readFileSync(profilePath, 'utf8').split('\n').filter(l => l.trim().length > 0);
   }
@@ -33,24 +33,11 @@ const banner = [
   "██╔══██╗  ██║   ██║  ██║  ██║  ██╔══██╗  ██╔══██║ ",
   "██║  ██║  ╚██████╔╝  ██████╔╝  ██║  ██║  ██║  ██║ ",
   "╚═╝  ╚═╝   ╚═════╝   ╚═════╝   ╚═╝  ╚═╝  ╚═╝  ╚═╝ ",
-  "          ╚══════ PRAJAPATI ══════╝               "
+  "             ──── PRAJAPATI ────                  "
 ];
 
-// 10x10 Saturn-like planet with ring
-const pluto = [
-  "   ░▒▓▓▒░ ",
-  " ░▓████▓░ ",
-  "▒████████▒",
-  "▓████████▓",
-  "▓████████▓",
-  "▒████████▒",
-  " ░▓████▓░ ",
-  "   ░▒▓▓▒░ ",
-  "  ══════  ",
-  "          "
-];
+const stars = ['·', '•', '○', '◌', '✧', '✦', '⋆', '✷'];
 
-const stars = ['·', '•', '○', '◌', '✦', '✧', '⋆'];
 
 // Themes
 const themes = [
@@ -80,6 +67,15 @@ const themes = [
     highlight: (text) => `\x1b[38;2;253;224;71m${text}\x1b[0m`, // Yellow
     text: pc.white,
     dim: pc.dim
+  },
+  {
+    name: 'Monochrome',
+    primary: pc.white,
+    secondary: pc.white,
+    accent: pc.white,
+    highlight: pc.white,
+    text: pc.white,
+    dim: pc.dim
   }
 ];
 
@@ -91,7 +87,6 @@ const colors = {
 module.exports = {
   portrait,
   banner,
-  pluto,
   stars,
   themes,
   colors

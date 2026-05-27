@@ -3,7 +3,7 @@ const EventEmitter = require('events');
 class Animation extends EventEmitter {
   constructor() {
     super();
-    this.tickRate = 100; // ms
+    this.tickRate = 50; // ms (20 FPS)
     this.timer = null;
     this.frame = 0;
   }

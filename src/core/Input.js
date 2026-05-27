@@ -14,11 +14,12 @@ class Input extends EventEmitter {
     }
 
     process.stdin.on('keypress', (str, key) => {
-      if (key.ctrl && key.name === 'c') {
+      if (key && key.ctrl && key.name === 'c') {
         process.stdout.write('\x1b[?25h'); // Show cursor
         process.exit();
       }
-      this.emit('key', key.name, key);
+      const name = key ? key.name : str;
+      this.emit('key', name, key, str);
     });
   }
 }

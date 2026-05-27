@@ -60,7 +60,7 @@ const fallbackData = {
     { name: "C / C++", level: 80 },
     { name: "React / HTML / CSS", level: 85 },
     { name: "Arduino / ESP32 / IoT", level: 95 },
-    { name: "Circuit Design", level: 75 }
+    { name: "PCB Design", level: 75 }
   ],
   projects: [
     {
