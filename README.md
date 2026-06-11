@@ -1,6 +1,6 @@
 # rudraa-cli
 
-Hey! so I made this cli portflio thingy. Its pretty cool and shows my info right in the terminal. 
+Hey! so I made this cli portflio thing. Its pretty cool and shows my info right in the terminal. 
 
 Check it out:
 ![CLI Portfolio](Screenshot%20from%202026-06-11%2000-02-10.png)
